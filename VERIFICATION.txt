@@ -1,0 +1,11 @@
+Project Metal Saga | v1.0.0-rc6
+
+Japanese source 67108864 bytes | CRC32 09D9E5F1 | SHA-256 bb81592efc88b858eae956520ebff5676c792880d71b0d3e3ae8dc0f97fb329a
+English output 67108864 bytes | CRC32 1D3EF60F | SHA-256 6a7d7d44907910884e41cbe11ee49adef75ab76b4f234dbc8a02820916406edb
+BPS patch 1100598 bytes | CRC32 2144DF1C | SHA-256 9e547ce9d2ec560e4b71e592b82c988a31a7f03404b8bd4b7f23af14fc6a6875
+
+Verified BPS source, target and patch CRC32 values.
+Reapplied with apply.py and compared byte for byte with the tested RC6 image.
+6826 named files checked for valid bounds.
+291 PYS files with 12658 string references, including repeated text. No kana or CJK ideographs found in those strings.
+This scan does not cover graphics, player-entered names or every runtime message. See QA.md for playtesting limits.
